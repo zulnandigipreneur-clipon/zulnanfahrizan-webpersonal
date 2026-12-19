@@ -1,0 +1,1589 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F1F6F6" />
+
+  <!-- SEO Metadata -->
+  <title>BUKAN BOT. — Zulnan Fahrizan | Bukan Sekadar Pakai AI.</title>
+  <meta
+    name="description"
+    content="Portofolio dan ekosistem produk digital Zulnan Fahrizan (BUKAN BOT.). Eksperimen, bangun, dan buktikan melalui produk digital siap pakai, AI engine generator, dan workflow praktis."
+  />
+  <meta name="author" content="Zulnan Fahrizan" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content="BUKAN BOT. — Zulnan Fahrizan | Bukan Sekadar Pakai AI." />
+  <meta
+    property="og:description"
+    content="Eksperimen. Bangun. Buktikan. Portofolio pribadi dan katalog produk digital siap pakai oleh Zulnan Fahrizan."
+  />
+  <meta property="og:site_name" content="BUKAN BOT." />
+
+  <!-- Google Fonts: Instrument Sans, Bebas Neue & Geist Mono (Exact File 1 Typography) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Geist+Mono:wght@400;500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="./js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="bg-paper text-ink selection:bg-sage selection:text-ink">
+  <!-- =========================================================
+       TOP SCROLL PROGRESS BAR (2.5px)
+       ========================================================= -->
+  <div
+    id="scroll-progress-bar"
+    aria-hidden="true"
+    class="fixed inset-x-0 top-0 z-50 h-[2.5px] origin-left bg-sage transition-colors duration-300"
+    style="transform: scaleX(0);"
+  ></div>
+
+  <!-- =========================================================
+       CUSTOM MORPHING CURSOR (DESKTOP FINE POINTER)
+       ========================================================= -->
+  <div id="custom-cursor" aria-hidden="true">
+    <div id="custom-cursor-pill">
+      <span id="custom-cursor-text" class="opacity-0 transition-opacity duration-150"></span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SECTION A — ADAPTIVE EDITORIAL HEADER
+       ========================================================= -->
+  <header
+    id="site-header"
+    class="fixed top-0 left-0 right-0 z-40 w-full border-b transition-colors duration-300"
+  >
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 h-16 sm:h-20 flex items-center justify-between gap-6">
+      <!-- Brand Wordmark (File 2 Personal Identity) -->
+      <a
+        href="#top"
+        class="font-display font-bold text-base sm:text-lg tracking-[-0.03em] focus:outline-none focus-visible:ring-2 focus-visible:ring-sage rounded-sm py-1 inline-flex items-center gap-2"
+        aria-label="BUKAN BOT. — Zulnan Fahrizan"
+      >
+        <span class="size-6 rounded-md bg-sage text-ink font-mono text-[11px] font-bold flex items-center justify-center">
+          ZF
+        </span>
+        <span>BUKAN BOT<span class="header-brand-dot text-sage transition-colors">.</span></span>
+      </a>
+
+      <!-- Minimal Editorial In-Page Nav (Desktop) -->
+      <nav aria-label="Navigasi halaman" class="hidden md:flex items-center gap-8 font-mono text-xs uppercase tracking-[0.14em] opacity-80">
+        <a href="#about" class="hover:opacity-100 transition-opacity py-1 editorial-link">Tentang</a>
+        <a href="#what-i-build" class="hover:opacity-100 transition-opacity py-1 editorial-link">Fokus</a>
+        <a href="#projects" class="hover:opacity-100 transition-opacity py-1 editorial-link">Karya &amp; Produk</a>
+        <a href="#collaborate" class="hover:opacity-100 transition-opacity py-1 editorial-link">Kontak</a>
+      </nav>
+
+      <!-- Top-Right Hamburger Menu -->
+      <button
+        id="hamburger-btn"
+        type="button"
+        aria-label="Buka menu produk digital dan tautan Zulnan Fahrizan"
+        aria-expanded="false"
+        aria-controls="external-drawer"
+        class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-full border border-paper/25 hover:border-sage hover:text-sage transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+      >
+        <span class="hidden sm:inline font-mono text-[11px] uppercase tracking-[0.14em]">Menu</span>
+        <span class="flex flex-col justify-center items-end gap-[4.5px] w-4 h-3.5" aria-hidden="true">
+          <span class="w-4 h-[1.5px] bg-current"></span>
+          <span class="w-2.5 h-[1.5px] bg-current"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       FLOATING BOTTOM PILL DOCK
+       ========================================================= -->
+  <nav
+    id="floating-dock"
+    aria-label="Navigasi bagian"
+    class="fixed bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-40 rounded-full border border-line/80 bg-paper/90 p-1.5 shadow-[0_14px_40px_-10px_rgba(7,29,32,0.28)] backdrop-blur-xl flex items-center gap-1"
+  >
+    <a
+      href="#top"
+      data-dock-target="top"
+      title="Beranda"
+      aria-label="Beranda"
+      class="dock-link is-active size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" />
+      </svg>
+    </a>
+    <a
+      href="#about"
+      data-dock-target="about"
+      title="Tentang Zulnan"
+      aria-label="Tentang Zulnan"
+      class="dock-link size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 7.5a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0zM4.5 20.25a7.5 7.5 0 0 1 15 0" />
+      </svg>
+    </a>
+    <a
+      href="#what-i-build"
+      data-dock-target="what-i-build"
+      title="Fokus & Ekosistem"
+      aria-label="Fokus dan Ekosistem"
+      class="dock-link size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zm0 9l8-4.5M12 12v9M12 12L4 7.5" />
+      </svg>
+    </a>
+    <a
+      href="#projects"
+      data-dock-target="projects"
+      title="Karya & Produk Digital"
+      aria-label="Karya dan Produk Digital"
+      class="dock-link size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <rect width="7" height="7" x="3.5" y="3.5" rx="1.5" />
+        <rect width="7" height="7" x="13.5" y="3.5" rx="1.5" />
+        <rect width="7" height="7" x="3.5" y="13.5" rx="1.5" />
+        <rect width="7" height="7" x="13.5" y="13.5" rx="1.5" />
+      </svg>
+    </a>
+    <a
+      href="#collaborate"
+      data-dock-target="collaborate"
+      title="Kontak & Kolaborasi"
+      aria-label="Kontak dan Kolaborasi"
+      class="dock-link size-10 sm:size-11 rounded-full flex items-center justify-center text-ink-soft hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 7.5A2.5 2.5 0 0 1 5.5 5h13A2.5 2.5 0 0 1 21 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 16.5v-9zm0 0l9 6 9-6" />
+      </svg>
+    </a>
+  </nav>
+
+  <!-- =========================================================
+       HAMBURGER DRAWER — TAUTAN & PRODUK DIGITAL ZULNAN
+       ========================================================= -->
+  <div
+    id="drawer-backdrop"
+    class="drawer-backdrop fixed inset-0 z-50 bg-ink/70 backdrop-blur-sm"
+    aria-hidden="true"
+  ></div>
+
+  <aside
+    id="external-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    class="drawer-panel fixed top-0 right-0 z-50 h-full w-full sm:w-[460px] bg-ink text-paper border-l border-paper/15 flex flex-col justify-between p-6 sm:p-10 overflow-y-auto"
+  >
+    <div>
+      <!-- Drawer Header -->
+      <div class="flex items-center justify-between pb-6 border-b border-paper/15">
+        <div>
+          <p class="eyebrow text-paper/45">Zulnan Fahrizan &middot; Portfolio</p>
+          <h2 id="drawer-title" class="font-display font-bold text-lg tracking-[-0.02em] text-paper mt-1">
+            BUKAN BOT<span class="text-sage">.</span>
+          </h2>
+        </div>
+        <button
+          id="close-drawer-btn"
+          type="button"
+          aria-label="Tutup menu"
+          class="w-10 h-10 rounded-full border border-paper/20 flex items-center justify-center text-paper hover:border-sage hover:bg-sage hover:text-ink transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- External & Quick Product Links -->
+      <div class="mt-8">
+        <p class="eyebrow text-paper/45 mb-3">
+          Produk digital &amp; tautan pribadi
+        </p>
+        <ul id="external-links-list" class="divide-y divide-paper/15 border-t border-b border-paper/15">
+          <!-- Rendered via JS -->
+        </ul>
+      </div>
+
+      <!-- Mobile In-Page Jump Links -->
+      <div class="mt-8 md:hidden">
+        <p class="eyebrow text-paper/45 mb-3">
+          Di halaman ini
+        </p>
+        <div class="grid grid-cols-2 gap-y-2.5 gap-x-4 text-sm text-paper/80">
+          <a href="#about" class="drawer-inpage-link hover:text-sage py-1">Tentang Zulnan</a>
+          <a href="#what-i-build" class="drawer-inpage-link hover:text-sage py-1">Fokus &amp; Ekosistem</a>
+          <a href="#projects" class="drawer-inpage-link hover:text-sage py-1">Karya &amp; Produk</a>
+          <a href="#collaborate" class="drawer-inpage-link text-sage py-1">Kontak &amp; Kolaborasi</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Drawer Footer -->
+    <div class="mt-10 pt-5 border-t border-paper/15 flex items-center justify-between text-xs text-paper/50 font-mono">
+      <span>Zulnan Fahrizan</span>
+      <span class="text-sage">Eksperimen. Bangun. Buktikan.</span>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       MAIN CONTENT
+       ========================================================= -->
+  <main id="top">
+    <!-- =======================================================
+         SECTION B — DARK FOREST SHADER HERO + ZULNAN PORTRAIT + FILE 1 SHADOW
+         ======================================================= -->
+    <section
+      id="hero-section"
+      class="relative w-full min-h-[92svh] sm:min-h-[95svh] bg-ink text-paper overflow-hidden flex flex-col justify-end pt-20 sm:pt-24"
+    >
+      <!-- Animated Procedural Grainy Pine-Teal Shader Canvas -->
+      <canvas
+        id="hero-shader-canvas"
+        aria-hidden="true"
+        class="absolute inset-0 z-0 w-full h-full pointer-events-none opacity-95"
+      ></canvas>
+
+      <!-- Layered Hero Background Gradient Shadow & Atmospheric Vignette -->
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 z-[2]"
+        style="background: radial-gradient(circle at 72% 46%, rgba(124,197,182,0.14) 0%, rgba(13,44,47,0.35) 38%, rgba(4,16,18,0.82) 100%), linear-gradient(to right, rgba(4,16,18,0.72) 0%, rgba(4,16,18,0.22) 48%, rgba(4,16,18,0.52) 100%);"
+      ></div>
+
+      <!-- Right-Side Dominant Cutout Portrait + Symmetrical Soft-Blurred Gradient Halo -->
+      <div
+        id="hero-bg-layer"
+        class="relative lg:absolute lg:inset-0 z-10 w-full max-w-7xl mx-auto px-5 sm:px-10 flex items-end justify-center lg:justify-end pointer-events-none"
+      >
+        <div class="hero-portrait-group-fade relative flex items-end justify-center lg:mr-[2%] h-[50svh] sm:h-[58svh] lg:h-[86svh] lg:max-h-[800px] w-auto">
+          <!-- Outer Soft Ambient Glow Behind Pop-Out Circle -->
+          <div
+            aria-hidden="true"
+            class="pointer-events-none absolute bottom-[5%] sm:bottom-[7%] left-1/2 -translate-x-1/2 w-[250px] h-[250px] sm:w-[330px] sm:h-[330px] lg:w-[420px] lg:h-[420px] rounded-full bg-sage/30 blur-3xl"
+          ></div>
+
+          <!-- Centered Pop-Out Circle (Positioned Lower so Head & Upper Shoulders Break Out Above Rim) -->
+          <div
+            id="hero-halo-circle"
+            aria-hidden="true"
+            class="hero-halo-anim pointer-events-none absolute bottom-[5%] sm:bottom-[7%] left-1/2 -translate-x-1/2 w-[220px] h-[220px] sm:w-[295px] sm:h-[295px] lg:w-[375px] lg:h-[375px] rounded-full blur-[2px] border border-sage/35 shadow-[0_0_95px_rgba(124,197,182,0.34),inset_0_-30px_50px_rgba(7,29,32,0.55)]"
+            style="background: radial-gradient(circle at 50% 34%, rgba(124,197,182,0.84) 0%, rgba(88,162,151,0.55) 56%, rgba(19,65,68,0.28) 100%);"
+          ></div>
+
+          <!-- Transparent Half-Body Cutout Portrait with Exact File 1 Shadow & Bottom Dissolve -->
+          <button
+            id="hero-portrait-preview-btn"
+            type="button"
+            data-cursor-label="Foto"
+            aria-label="Pratinjau foto Zulnan Fahrizan"
+            class="pointer-events-auto relative z-10 h-full w-auto flex items-end focus:outline-none focus-visible:ring-2 focus-visible:ring-sage rounded-xl"
+          >
+            <img
+              id="hero-portrait-img"
+              src="./assets/hero_zulnan_cutout.webp"
+              alt="Potret setengah badan Zulnan Fahrizan — BUKAN BOT."
+              class="hero-portrait-anim hero-portrait-treatment h-full w-auto max-w-full object-contain object-bottom transition-transform duration-500 ease-out hover:scale-[1.015]"
+              loading="eager"
+              decoding="async"
+            />
+          </button>
+        </div>
+      </div>
+
+      <!-- Multi-Stop Smooth Dissolve into Cool Mist Paper (#F1F6F6) at Bottom -->
+      <div
+        class="hero-paper-fade absolute inset-x-0 bottom-0 h-[96px] sm:h-[120px] z-20 pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Foreground Editorial Composition (Left-Aligned on Desktop, Cleanly Below Portrait on Mobile) -->
+      <div class="relative z-30 max-w-7xl mx-auto w-full px-5 sm:px-10 pt-2 lg:pt-28 pb-20 sm:pb-24">
+        <!-- Personal Brand Identity Badge -->
+        <div class="hero-stagger hero-d1 inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 px-3.5 py-1.5 rounded-full bg-ink/85 backdrop-blur-md border border-paper/15 text-xs sm:text-sm text-paper/85 mb-4">
+          <span class="w-2 h-2 rounded-full bg-sage animate-pulse" aria-hidden="true"></span>
+          <span class="font-semibold text-paper">Zulnan Fahrizan</span>
+          <span class="text-paper/35" aria-hidden="true">&middot;</span>
+          <span class="font-mono text-[11px] uppercase tracking-[0.12em] text-sage">BUKAN BOT. &mdash; AI Builder &amp; Digital Creator</span>
+        </div>
+
+        <!-- Sculptural Display Headline -->
+        <h1 class="hero-stagger hero-d2 display-tight font-extrabold text-[clamp(2.5rem,6.8vw,5.25rem)] text-paper drop-shadow-[0_6px_28px_rgba(7,29,32,0.72)] max-w-2xl mb-4 sm:mb-5">
+          Bukan Sekadar<br />
+          Pakai <span class="text-sage">AI.</span>
+        </h1>
+
+        <!-- Supporting Copy & CTAs -->
+        <div class="hero-stagger hero-d3 max-w-lg">
+          <p class="text-sm sm:text-base lg:text-lg font-normal leading-relaxed text-paper/90 drop-shadow-[0_2px_12px_rgba(7,29,32,0.8)] mb-6 sm:mb-7">
+            Eksperimen. Bangun. Buktikan. Kumpulan karya pribadi, Free Resource Hub, dan produk digital siap pakai yang bisa langsung diakses lintas perangkat.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+            <a
+              href="#projects"
+              data-cursor-label="Lihat"
+              class="group inline-flex items-center justify-between sm:justify-center gap-3 pl-6 pr-2.5 py-2.5 rounded-full bg-sage text-ink font-semibold text-sm hover:bg-mint-soft transition-colors shadow-[0_10px_30px_-10px_rgba(124,197,182,0.5)]"
+            >
+              <span>Jelajahi Karya &amp; Produk</span>
+              <span class="arrow-circle size-8 rounded-full bg-ink text-sage flex items-center justify-center">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </a>
+            <a
+              href="https://wa.me/62895626270070"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group inline-flex items-center justify-between sm:justify-center gap-3 px-6 py-3.5 rounded-full bg-ink/85 backdrop-blur-md border border-paper/25 text-paper font-medium text-sm hover:border-sage hover:text-sage transition-colors"
+            >
+              <span>Hubungi WhatsApp</span>
+              <span aria-hidden="true" class="transition-transform group-hover:translate-x-1">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION C — TENTANG ZULNAN & EKOSISTEM PRODUK DIGITAL
+         ======================================================= -->
+    <section id="about" class="perf-section pt-6 sm:pt-9 lg:pt-10 pb-12 sm:pb-16 bg-paper paper-grid-bg text-ink">
+      <div class="max-w-7xl mx-auto px-5 sm:px-10">
+        <!-- Personal Brand Intro Strip Right Above 01 -->
+        <div class="reveal mb-6 sm:mb-7 pb-3.5 border-b border-line flex flex-wrap items-center justify-between gap-4 text-xs text-ink font-mono">
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span class="uppercase tracking-[0.14em] font-semibold text-ink">BUKAN BOT.</span>
+            <span class="text-ink/35" aria-hidden="true">/</span>
+            <span class="text-ink-soft">Gua Zulnan, bukan bot &mdash; bangun sistem nyata, bukan cuma simpan teori.</span>
+          </div>
+          <a href="#projects" class="hidden sm:inline-flex items-center gap-1.5 text-ink hover:text-moss transition-colors uppercase tracking-[0.14em]">
+            <span>Lihat produk</span>
+            <span aria-hidden="true">&darr;</span>
+          </a>
+        </div>
+
+        <!-- Top 12-Col Statement Composition -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 items-end pb-10 sm:pb-14 border-b border-line">
+          <div class="md:col-span-8">
+            <p class="eyebrow mb-4">01 &mdash; Tentang Zulnan &amp; Pendekatan Kerja</p>
+            <h2
+              class="word-reveal font-condensed-statement text-[clamp(3rem,7.2vw,6.25rem)] text-ink"
+              data-word-reveal
+            >
+              Eksperimen. Bangun.
+              <span class="inline box-decoration-clone rounded-md bg-mint-soft px-2.5 py-0.5 text-ink">Buktikan.</span>
+            </h2>
+          </div>
+
+          <div class="md:col-span-4 space-y-6 reveal">
+            <p class="text-base sm:text-lg font-normal text-ink-soft leading-relaxed">
+              Tidak perlu mulai dari nol. Mulai dari sistem kerja dan koleksi produk digital siap pakai yang sudah diuji untuk langsung jalan hari ini.
+            </p>
+            <a
+              href="#projects"
+              class="group inline-flex items-center gap-3 text-sm font-semibold text-ink"
+            >
+              <span class="editorial-link">Lihat katalog karya &amp; produk</span>
+              <span class="arrow-circle size-11 rounded-full border border-ink/25 flex items-center justify-center group-hover:bg-ink group-hover:text-sage group-hover:border-ink">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Narrative Essay & 4 Principles (Blended File 2 Bio + File 1 Product Structure) -->
+        <div class="pt-10 sm:pt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <!-- Left Sticky Narrative Anchor -->
+          <div class="lg:col-span-4 lg:sticky lg:top-28 reveal">
+            <p class="eyebrow mb-3">Langkah Kecil Dimulai Hari Ini</p>
+            <p class="display-tight text-2xl sm:text-3xl font-semibold text-ink mb-4">
+              Bukan sekadar teori AI &mdash; fokus membangun aset digital yang benar-benar terpakai.
+            </p>
+            <p class="text-sm text-ash leading-relaxed">
+              Setiap eksperimen dibedah jujur: mana yang gagal, mana yang berhasil, lalu dirapikan menjadi produk digital siap pakai lintas perangkat.
+            </p>
+          </div>
+
+          <!-- Right Narrative & Recessed Principles Grid -->
+          <div class="lg:col-span-8 space-y-8">
+            <div class="reveal space-y-4 text-base sm:text-[1.0625rem] font-normal leading-[1.72] text-ink-soft">
+              <p>
+                Gua <strong class="font-semibold text-ink">Zulnan Fahrizan</strong>, dikenal sebagai <strong class="font-semibold text-ink">Zulnan</strong> &mdash; kreator dan builder di balik <strong class="font-semibold text-ink">BUKAN BOT.</strong> Di era digital sekarang, peluang terbesar ada di tangan orang yang berani membangun dan menguji sistem nyata, bukan sekadar jadi penonton dan menumpuk folder <em>Saved</em>.
+              </p>
+              <p>
+                Lewat perjalanan <strong class="font-semibold text-ink">Build in Public</strong>, gua membangun <strong class="font-semibold text-ink">Free Resource Hub</strong> pribadi sebagai ruang berbagi template prompt, workflow AI, dan hasil eksperimen nyata yang bisa langsung kamu pakai secara gratis.
+              </p>
+              <p>
+                Di luar proyek gratis itu, gua juga berkolaborasi bersama <strong class="font-semibold text-ink">owner clipON</strong> merancang ekosistem <strong class="font-semibold text-ink">produk digital siap pakai</strong> &mdash; mulai dari portal <strong class="font-semibold text-ink">WEB APP by clipON</strong>, <strong class="font-semibold text-ink">39+ AI Engine Generator</strong>, media edukasi anak, hingga <strong class="font-semibold text-ink">Satset Motion</strong> &mdash; yang dibuat khusus untuk membantu pemula, kreator, maupun karyawan yang ingin mulai membangun penghasilan digital tanpa harus merakit semuanya dari nol.
+              </p>
+            </div>
+
+            <!-- 4 Principles in Recessed Paper-2 Bento Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="blur-reveal rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-7">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full border border-line bg-paper text-ink mb-4">
+                  01 &middot; Eksperimen Nyata
+                </span>
+                <p class="text-sm leading-relaxed text-ink-soft">
+                  Dibangun dari proses trial-and-error nyata, bukan sekadar klaim teori atau janji instan.
+                </p>
+              </div>
+              <div class="blur-reveal rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-7" style="transition-delay: 80ms;">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full border border-line bg-paper text-ink mb-4">
+                  02 &middot; Produk Siap Pakai
+                </span>
+                <p class="text-sm leading-relaxed text-ink-soft">
+                  Koleksi portal web app, AI engine generator, dan media edukasi yang terkurasi rapi dalam satu tempat.
+                </p>
+              </div>
+              <div class="blur-reveal rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-7" style="transition-delay: 140ms;">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full border border-line bg-paper text-ink mb-4">
+                  03 &middot; Multi Device Access
+                </span>
+                <p class="text-sm leading-relaxed text-ink-soft">
+                  Fleksibel dan ringan &mdash; bisa dibuka di HP, tablet, maupun laptop kapan saja kamu butuh.
+                </p>
+              </div>
+              <div class="blur-reveal rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-7" style="transition-delay: 200ms;">
+                <span class="inline-block font-mono text-[11px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full border border-line bg-paper text-ink mb-4">
+                  04 &middot; Untuk Semua Level
+                </span>
+                <p class="text-sm leading-relaxed text-ink-soft">
+                  Dirancang khusus untuk pemula, kreator, maupun karyawan yang ingin mulai membangun penghasilan digital.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION D — FOKUS & EKOSISTEM KARYA (BENTO + DRAFTING DIVIDER)
+         ======================================================= -->
+    <section id="what-i-build" class="perf-section pt-6 pb-12 sm:pb-16 bg-paper paper-grid-bg text-ink">
+      <div class="max-w-7xl mx-auto px-5 sm:px-10">
+        <!-- Section Heading with Word-Clip Reveal -->
+        <div class="mb-8 sm:mb-10 max-w-4xl">
+          <p class="eyebrow mb-4">02 &mdash; Fokus &amp; Ekosistem Karya</p>
+          <h2
+            class="word-reveal display-tight text-[clamp(2.4rem,6.5vw,5.25rem)] font-semibold text-ink"
+            data-word-reveal
+          >
+            Tiga pilar utama yang gua bangun &amp; kurasi.
+          </h2>
+        </div>
+
+        <!-- Bento Grid Layout (Exact File 1 Structure, Blended with Zulnan's Digital Product Focus) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <!-- Pillar 01 (Span 2 on Desktop) -->
+          <article class="blur-reveal lg:col-span-2 rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-8 flex flex-col justify-between gap-8 group">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-2.5">
+                <div class="size-11 rounded-xl bg-ink text-sage flex items-center justify-center transition-transform duration-300 group-hover:-translate-y-0.5" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                  </svg>
+                </div>
+                <span class="font-mono text-xs text-ash">01</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Web App Portal</span>
+                <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">39+ AI Engine</span>
+                <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Multi Device</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-ink mb-2">
+                Portal Web App &amp; AI Engine Generator
+              </h3>
+              <p class="text-sm sm:text-base font-normal leading-relaxed text-ink-soft max-w-xl">
+                Satu portal terpusat untuk mengakses berbagai produk digital plus 39+ AI Engine siap pakai untuk menciptakan tools, game, konten, hingga buku digitalmu sendiri.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 02 -->
+          <article class="blur-reveal rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-8 flex flex-col justify-between gap-8 group" style="transition-delay: 90ms;">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-2.5">
+                <div class="size-11 rounded-xl bg-ink text-sage flex items-center justify-center transition-transform duration-300 group-hover:-translate-y-0.5" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+                  </svg>
+                </div>
+                <span class="font-mono text-xs text-ash">02</span>
+              </div>
+              <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Spesial Deal</span>
+            </div>
+
+            <div>
+              <h3 class="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-ink mb-2">
+                Media Edukasi &amp; Eduverse
+              </h3>
+              <p class="text-sm sm:text-base font-normal leading-relaxed text-ink-soft">
+                Media belajar anak siap cetak dan platform Eduverse interaktif yang seru untuk anak usia dini sampai sekolah dasar.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pillar 03: Free Resource (Karya Pribadi File 2) -->
+          <article class="blur-reveal md:col-span-2 lg:col-span-3 rounded-2xl border border-line bg-paper-2/60 hover:bg-paper-2 transition-colors p-6 sm:p-8 flex flex-col justify-between gap-6 group" style="transition-delay: 160ms;">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-2.5">
+                <div class="size-11 rounded-xl bg-ink text-sage flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:-translate-y-0.5" aria-hidden="true">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9.776c.112-.017.227-.026.344-.026h15.812c.117 0 .232.009.344.026m-16.5 0a2.25 2.25 0 0 0-1.883 2.542l.857 6a2.25 2.25 0 0 0 2.227 1.932H19.05a2.25 2.25 0 0 0 2.227-1.932l.857-6a2.25 2.25 0 0 0-1.883-2.542m-16.5 0V6A2.25 2.25 0 0 1 6 3.75h3.879a1.5 1.5 0 0 1 1.06.44l2.122 2.12a1.5 1.5 0 0 0 1.06.44H18A2.25 2.25 0 0 1 20.25 9v.776" />
+                  </svg>
+                </div>
+                <span class="font-mono text-xs text-ash">03</span>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Akses Gratis</span>
+                <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Prompt &amp; Workflow</span>
+                <span class="px-3 py-1 rounded-full border border-line bg-paper text-xs text-ink-soft">Karya Pribadi</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-xl sm:text-2xl font-semibold tracking-[-0.02em] text-ink mb-2">
+                Free Resource &amp; Aset Eksperimen Pribadi
+              </h3>
+              <p class="text-sm sm:text-base font-normal leading-relaxed text-ink-soft max-w-3xl">
+                Hub resource gratis yang gua bangun sendiri untuk berbagi template prompt, panduan workflow AI, dan aset eksperimen praktis agar siapa saja bisa langsung mencoba tanpa mulai dari nol.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Drafting-Inspired Divider with Anchor Handles -->
+        <div class="relative mt-12 sm:mt-16 flex items-center" aria-hidden="true">
+          <span class="size-3.5 bg-paper border-2 border-ink shrink-0"></span>
+          <div class="w-full border-b-2 border-line"></div>
+          <span class="size-3.5 bg-paper border-2 border-ink shrink-0"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION E — KARYA & PROJECT: PRODUK DIGITAL (EXACT FILE 1 DESIGN, EMPTY CHECKOUT LINKS)
+         ======================================================= -->
+    <section id="projects" class="perf-section py-10 sm:py-14 lg:py-16 bg-paper paper-grid-bg text-ink">
+      <div class="max-w-7xl mx-auto px-5 sm:px-10">
+        <!-- Centered Reference Heading -->
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-12">
+          <p class="eyebrow mb-3">03 &mdash; Karya &amp; Project &middot; Produk Digital</p>
+          <h2
+            class="word-reveal display-tight text-[clamp(2.25rem,5.5vw,3.5rem)] font-semibold text-ink mb-4"
+            data-word-reveal
+          >
+            Produk Digital &amp; Spesial Deal.
+          </h2>
+          <p class="reveal text-sm sm:text-base font-normal text-ink-soft leading-relaxed">
+            Koleksi produk digital siap pakai yang tersedia di sini. Klik <strong class="font-semibold text-ink">Ringkasan</strong> untuk melihat detail lengkap masing-masing produk.
+          </p>
+        </div>
+
+        <!-- Personal Project (Free Resource) + 5 Digital Products (2x2 Grid + Satset Motion Video Card) -->
+        <div class="max-w-5xl mx-auto space-y-5 sm:space-y-8">
+          <!-- FEATURED PERSONAL PROJECT: BUKAN BOT — Free Resource (Authentic Web Preview Card) -->
+          <article class="blur-reveal rounded-[1.5rem] sm:rounded-[1.75rem] bg-white p-2 sm:p-3 shadow-[0_24px_60px_-28px_rgba(7,29,32,0.22)] border border-line/80 flex flex-col justify-between">
+            <div>
+              <!-- Faithful Static Website Snapshot of bukanbotstudio.vercel.app (Exact Live Layout & WhatsApp Community Banner) -->
+              <a
+                href="https://bukanbotstudio.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-label="Buka"
+                aria-label="Buka website BUKAN BOT — Free Resource di bukanbotstudio.vercel.app"
+                class="group relative flex flex-col justify-between w-full rounded-[1.15rem] sm:rounded-[1.375rem] overflow-hidden bg-[#0B0C0E] text-white border border-ink/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+                style="background-image: radial-gradient(circle at 84% 44%, rgba(184,255,0,0.16) 0%, rgba(11,12,14,0) 52%);"
+              >
+                <!-- Top Announcement Bar (Exact bukanbotstudio.vercel.app) -->
+                <div class="relative z-10 flex items-center justify-between gap-2 px-3.5 sm:px-5 py-2 bg-[#111316] border-b border-white/10 text-[9px] sm:text-[10px]">
+                  <div class="flex items-center gap-2 min-w-0">
+                    <span class="px-1.5 py-0.5 rounded bg-[#B8FF00] text-[#0B0C0E] font-mono font-bold uppercase tracking-wider shrink-0">
+                      BARU
+                    </span>
+                    <span class="text-white/75 truncate">
+                      79 Source Code &amp; AI Agent Lokal, 648 Prompt Siap Pakai, Katalog 17 Gaya Video, &amp; 112 Skill GitHub gratis.
+                    </span>
+                  </div>
+                  <span class="hidden sm:inline font-mono font-semibold text-[#B8FF00] shrink-0">
+                    Lihat Source Code &rarr;
+                  </span>
+                </div>
+
+                <!-- Site Main Navbar -->
+                <div class="relative z-10 flex items-center justify-between gap-3 px-4 sm:px-6 py-2.5 border-b border-white/10 bg-[#0B0C0E]/90">
+                  <div class="flex items-center gap-2">
+                    <span class="size-5 rounded bg-[#B8FF00] text-[#0B0C0E] font-mono text-[9px] font-black flex items-center justify-center">
+                      BB
+                    </span>
+                    <span class="font-display font-bold text-xs sm:text-sm tracking-[-0.02em] text-white">
+                      BUKAN BOT<span class="text-[#B8FF00]">.</span>
+                    </span>
+                    <span class="hidden xs:inline-block px-1.5 py-0.5 rounded border border-white/15 bg-white/5 font-mono text-[8px] uppercase tracking-[0.12em] text-white/65">
+                      FREE RESOURCE
+                    </span>
+                  </div>
+
+                  <div class="hidden md:flex items-center gap-4 text-[10px] text-white/60 font-medium">
+                    <span>Prompt</span>
+                    <span>Source Code</span>
+                    <span>Gaya Video</span>
+                    <span>Skill</span>
+                    <span>PRD</span>
+                  </div>
+
+                  <div class="flex items-center gap-1.5">
+                    <span class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-md border border-white/15 bg-white/5 font-mono text-[9px] text-white/55">
+                      Cari &#8984;K
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md bg-[#B8FF00] text-[#0B0C0E] font-mono text-[9px] font-bold">
+                      LIVE
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Main Hero Viewport Inside Snapshot -->
+                <div class="relative z-10 grid grid-cols-1 sm:grid-cols-12 items-center gap-4 sm:gap-6 px-4 sm:px-6 pt-5 sm:pt-6 pb-4 sm:pb-5">
+                  <div class="sm:col-span-7 space-y-2.5 sm:space-y-3">
+                    <div class="flex flex-wrap items-center gap-2 font-mono text-[9px] sm:text-[10px]">
+                      <span class="inline-flex items-center gap-1.5 text-[#B8FF00]">
+                        <span class="size-1.5 rounded-full bg-[#B8FF00]" aria-hidden="true"></span>
+                        <span>// eksperimen &middot; bangun &middot; buktikan</span>
+                      </span>
+                    </div>
+
+                    <h4 class="display-tight text-lg sm:text-2xl lg:text-[1.75rem] font-extrabold text-white leading-[1.08]">
+                      Resource gratis buat <span class="text-[#B8FF00]">eksekusi nyata</span>, bukan sekadar koleksi.
+                    </h4>
+
+                    <p class="text-[10px] sm:text-xs text-white/65 leading-relaxed">
+                      648 prompt siap salin, 79 source code &amp; AI agent lokal siap kustom, 17 gaya video animasi, 123 skill &amp; repo GitHub open-source, plus pembuat PRD (34 preset).
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-2 pt-1">
+                      <span class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-lg bg-[#B8FF00] text-[#0B0C0E] text-[10px] sm:text-[11px] font-bold transition-transform duration-300 group-hover:translate-x-0.5">
+                        <span>Jelajahi Source Code</span>
+                        <span aria-hidden="true">&rarr;</span>
+                      </span>
+                      <span class="inline-flex items-center px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-lg border border-white/20 bg-white/5 text-white/90 text-[10px] sm:text-[11px] font-medium">
+                        Buka Prompt Library
+                      </span>
+                    </div>
+                  </div>
+
+                  <!-- Right Side Vertical Portrait Card (Exact bukanbotstudio.vercel.app Style) -->
+                  <div class="hidden sm:block sm:col-span-5">
+                    <div class="relative rounded-xl overflow-hidden border border-white/15 bg-[#111512] aspect-[4/4.3] shadow-xl">
+                      <img
+                        src="./assets/hero_zulnan.jpg"
+                        alt="Potret Zulnan di BUKAN BOT — Free Resource"
+                        class="w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                        loading="eager"
+                        decoding="async"
+                      />
+                      <div class="absolute inset-x-0 bottom-0 p-2.5 bg-gradient-to-t from-black/90 via-black/55 to-transparent flex items-end justify-between gap-2">
+                        <div>
+                          <p class="text-[11px] font-bold text-white leading-tight">Zulnan</p>
+                          <p class="font-mono text-[9px] text-[#B8FF00]">@zulnanf.id</p>
+                        </div>
+                        <span class="font-mono text-[9px] text-white/75">Perbesar &nearr;</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Bottom WhatsApp Community Card (Exact bukanbotstudio.vercel.app) -->
+                <div class="relative z-10 px-4 sm:px-6 pb-4 sm:pb-5">
+                  <div class="rounded-xl bg-[#0D1E16] border border-[#25D366]/35 px-3.5 sm:px-4 py-2.5 sm:py-3 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3 min-w-0">
+                      <img
+                        src="./assets/hero_zulnan.jpg"
+                        alt="Avatar komunitas WhatsApp BUKAN BOT"
+                        class="size-9 rounded-lg object-cover object-top border border-[#25D366]/40 shrink-0"
+                        loading="eager"
+                        decoding="async"
+                      />
+                      <div class="min-w-0">
+                        <div class="flex items-center gap-2">
+                          <span class="text-xs font-bold text-white truncate">Gabung Komunitas WhatsApp</span>
+                          <span class="px-1.5 py-0.5 rounded bg-[#25D366]/20 border border-[#25D366]/40 text-[#25D366] font-mono text-[8px] font-bold uppercase">
+                            BUKA
+                          </span>
+                        </div>
+                        <p class="text-[10px] text-white/65 truncate">
+                          BUKAN BOT Lab &middot; uji coba aplikasi sebelum rilis, diskusi AI, &amp; request resource gratis lewat grup WhatsApp
+                        </p>
+                      </div>
+                    </div>
+                    <span class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#25D366] text-[#071A10] font-semibold text-[10px] sm:text-[11px] shrink-0">
+                      <span>Gabung WhatsApp</span>
+                      <span aria-hidden="true">&rarr;</span>
+                    </span>
+                  </div>
+                </div>
+              </a>
+
+              <!-- Card Text & Exact 3-Column Metrics -->
+              <div class="px-3 pt-5 pb-3 sm:px-5 sm:pt-6 sm:pb-4">
+                <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-2">
+                  <h3 class="text-lg sm:text-2xl font-semibold tracking-[-0.02em] text-ink">
+                    BUKAN BOT &mdash; Free Resource
+                  </h3>
+                  <span class="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.12em] text-ash shrink-0">
+                    RESOURCE HUB
+                  </span>
+                </div>
+
+                <p class="text-xs sm:text-sm font-normal leading-relaxed text-ink-soft mb-5 sm:mb-6">
+                  Hub resource gratis untuk eksekusi nyata: 648 prompt siap salin, 79 source code &amp; AI agent lokal, 123 skill open-source, pembuat PRD, serta Motion Studio 135 berbasis browser.
+                </p>
+
+                <dl class="grid grid-cols-3 gap-2 sm:gap-4 py-3.5 sm:py-4 border-t border-b border-line text-[11px] sm:text-xs mb-4 sm:mb-5">
+                  <div>
+                    <dt class="text-ash mb-1">Prompt</dt>
+                    <dd class="font-semibold text-moss">648 Siap Salin</dd>
+                  </div>
+                  <div>
+                    <dt class="text-ash mb-1">Source Code</dt>
+                    <dd class="font-semibold text-ink">79 &amp; AI Agent</dd>
+                  </div>
+                  <div>
+                    <dt class="text-ash mb-1">Studio</dt>
+                    <dd class="font-semibold text-ink">135 Motion</dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+
+            <div class="px-3 pb-3 sm:px-5 sm:pb-4 flex items-center justify-between gap-3">
+              <button
+                type="button"
+                data-project-id="proj-free-resource"
+                data-cursor-label="Detail"
+                class="project-modal-trigger inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink text-xs font-semibold transition-colors"
+              >
+                <span>Ringkasan</span>
+              </button>
+
+              <a
+                href="https://bukanbotstudio.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor-label="Buka"
+                class="group inline-flex items-center gap-2.5 text-xs font-semibold text-ink"
+              >
+                <span class="editorial-link">View Project</span>
+                <span class="arrow-circle size-10 sm:size-11 rounded-full bg-ink text-sage flex items-center justify-center group-hover:bg-sage group-hover:text-ink border border-ink shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <div class="grid grid-cols-2 gap-3 sm:gap-6 lg:gap-8">
+            <!-- PRODUCT 01: WEB APP by clipON -->
+            <article class="blur-reveal rounded-[1.25rem] sm:rounded-[1.75rem] bg-white p-1.5 sm:p-2.5 shadow-[0_24px_60px_-28px_rgba(7,29,32,0.2)] border border-line/70 flex flex-col justify-between">
+              <div>
+                <button
+                  type="button"
+                  data-checkout-product="prod-mvp-web-editor"
+                  data-cursor-label="Detail"
+                  aria-label="Lihat WEB APP by clipON"
+                  class="checkout-trigger group flex items-center justify-center aspect-square w-full bg-white border border-line/70 text-ink rounded-[1rem] sm:rounded-[1.375rem] p-4 sm:p-7 relative overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+                >
+                  <img
+                    src="./assets/prod_webapp.webp"
+                    alt="WEB APP by clipON — Satu Portal, Banyak Produk Digital"
+                    loading="eager"
+                    decoding="async"
+                    class="relative z-10 w-full h-full object-contain object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                  />
+                  <span class="absolute top-2 left-2 sm:top-3.5 sm:left-3.5 z-20 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-sage text-ink font-mono text-[8px] sm:text-[10px] font-semibold uppercase tracking-[0.1em] shadow-sm">
+                    Produk Utama
+                  </span>
+                </button>
+
+                <div class="px-2 pt-3 pb-2 sm:px-4 sm:pt-6 sm:pb-4">
+                  <div class="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5 mb-1.5 sm:mb-2">
+                    <h3 class="text-sm sm:text-xl lg:text-2xl font-semibold tracking-[-0.02em] text-ink leading-snug">
+                      WEB APP by clipON
+                    </h3>
+                    <span class="font-mono text-[9px] sm:text-[11px] uppercase tracking-[0.1em] text-ash shrink-0">
+                      Portal
+                    </span>
+                  </div>
+
+                  <p class="text-[11px] sm:text-sm font-normal leading-relaxed text-ink-soft mb-3 sm:mb-6">
+                    Satu portal untuk mengakses berbagai produk digital, katalog lengkap, beragam kategori di HP, tablet, dan laptop.
+                  </p>
+
+                  <dl class="hidden sm:grid grid-cols-3 gap-3 py-4 border-t border-b border-line text-xs mb-5">
+                    <div>
+                      <dt class="text-ash mb-1">Akses</dt>
+                      <dd class="font-semibold text-moss">Multi Device</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Katalog</dt>
+                      <dd class="font-semibold text-ink">Lengkap</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Status</dt>
+                      <dd class="font-semibold text-ink">Siap Pakai</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <div class="px-2 pb-2 sm:px-4 sm:pb-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2 sm:gap-3">
+                <button
+                  type="button"
+                  data-project-id="prod-mvp-web-editor"
+                  data-cursor-label="Detail"
+                  class="project-modal-trigger inline-flex items-center justify-center gap-1.5 px-3 py-2 sm:px-4 sm:py-2.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink text-[11px] sm:text-xs font-semibold transition-colors"
+                >
+                  <span>Ringkasan</span>
+                </button>
+
+                <button
+                  type="button"
+                  data-checkout-product="prod-mvp-web-editor"
+                  data-cursor-label="Ambil"
+                  class="checkout-trigger group inline-flex items-center justify-center sm:justify-end gap-2 px-3 py-2 sm:p-0 rounded-full sm:rounded-none bg-ink sm:bg-transparent text-sage sm:text-ink text-[11px] sm:text-xs font-semibold"
+                >
+                  <span class="sm:editorial-link">Ambil</span>
+                  <span class="hidden sm:flex arrow-circle size-10 lg:size-11 rounded-full bg-ink text-sage items-center justify-center group-hover:bg-sage group-hover:text-ink border border-ink shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                    </svg>
+                  </span>
+                  <span class="sm:hidden" aria-hidden="true">&nearr;</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- PRODUCT 02: 39 Tools Engine Generator -->
+            <article class="blur-reveal rounded-[1.25rem] sm:rounded-[1.75rem] bg-white p-1.5 sm:p-2.5 shadow-[0_24px_60px_-28px_rgba(7,29,32,0.2)] border border-line/70 flex flex-col justify-between" style="transition-delay: 80ms;">
+              <div>
+                <button
+                  type="button"
+                  data-checkout-product="prod-39-tools"
+                  data-cursor-label="Detail"
+                  aria-label="Lihat 39 Tools Engine Generator"
+                  class="checkout-trigger group flex items-center justify-center aspect-square w-full bg-white border border-line/70 text-ink rounded-[1rem] sm:rounded-[1.375rem] p-4 sm:p-7 relative overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+                >
+                  <img
+                    src="./assets/prod_39tools.webp"
+                    alt="39 Tools Engine Generator &amp; Bonus 3 Game Interaktif"
+                    loading="eager"
+                    decoding="async"
+                    class="relative z-10 w-full h-full object-contain object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                  />
+                  <span class="absolute top-2 left-2 sm:top-3.5 sm:left-3.5 z-20 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-sage text-ink font-mono text-[8px] sm:text-[10px] font-semibold uppercase tracking-[0.1em] shadow-sm">
+                    AI Engine
+                  </span>
+                </button>
+
+                <div class="px-2 pt-3 pb-2 sm:px-4 sm:pt-6 sm:pb-4">
+                  <div class="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5 mb-1.5 sm:mb-2">
+                    <h3 class="text-sm sm:text-xl lg:text-2xl font-semibold tracking-[-0.02em] text-ink leading-snug">
+                      39 Tools Engine Generator
+                    </h3>
+                    <span class="font-mono text-[9px] sm:text-[11px] uppercase tracking-[0.1em] text-ash shrink-0">
+                      +3 Game
+                    </span>
+                  </div>
+
+                  <p class="text-[11px] sm:text-sm font-normal leading-relaxed text-ink-soft mb-3 sm:mb-6">
+                    39+ AI Engine siap pakai untuk bikin tools, game, konten, buku digital, plus 3 bonus game interaktif.
+                  </p>
+
+                  <dl class="hidden sm:grid grid-cols-3 gap-3 py-4 border-t border-b border-line text-xs mb-5">
+                    <div>
+                      <dt class="text-ash mb-1">Engine</dt>
+                      <dd class="font-semibold text-moss">39+ AI Tools</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Bonus</dt>
+                      <dd class="font-semibold text-ink">3 Game</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Status</dt>
+                      <dd class="font-semibold text-ink">Siap Pakai</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <div class="px-2 pb-2 sm:px-4 sm:pb-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2 sm:gap-3">
+                <button
+                  type="button"
+                  data-project-id="prod-39-tools"
+                  data-cursor-label="Detail"
+                  class="project-modal-trigger inline-flex items-center justify-center gap-1.5 px-3 py-2 sm:px-4 sm:py-2.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink text-[11px] sm:text-xs font-semibold transition-colors"
+                >
+                  <span>Ringkasan</span>
+                </button>
+
+                <button
+                  type="button"
+                  data-checkout-product="prod-39-tools"
+                  data-cursor-label="Ambil"
+                  class="checkout-trigger group inline-flex items-center justify-center sm:justify-end gap-2 px-3 py-2 sm:p-0 rounded-full sm:rounded-none bg-ink sm:bg-transparent text-sage sm:text-ink text-[11px] sm:text-xs font-semibold"
+                >
+                  <span class="sm:editorial-link">Ambil</span>
+                  <span class="hidden sm:flex arrow-circle size-10 lg:size-11 rounded-full bg-ink text-sage items-center justify-center group-hover:bg-sage group-hover:text-ink border border-ink shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                    </svg>
+                  </span>
+                  <span class="sm:hidden" aria-hidden="true">&nearr;</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- PRODUCT 03: Paket Lengkap Media Belajar Anak -->
+            <article class="blur-reveal rounded-[1.25rem] sm:rounded-[1.75rem] bg-white p-1.5 sm:p-2.5 shadow-[0_24px_60px_-28px_rgba(7,29,32,0.2)] border border-line/70 flex flex-col justify-between" style="transition-delay: 120ms;">
+              <div>
+                <button
+                  type="button"
+                  data-checkout-product="prod-deal-2"
+                  data-cursor-label="Detail"
+                  aria-label="Lihat Paket Lengkap Media Belajar Anak"
+                  class="checkout-trigger group flex items-center justify-center aspect-square w-full bg-white border border-line/70 text-ink rounded-[1rem] sm:rounded-[1.375rem] p-4 sm:p-7 relative overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+                >
+                  <img
+                    src="./assets/prod_mediabelajar.webp"
+                    alt="Paket Lengkap Media Belajar Anak"
+                    loading="eager"
+                    decoding="async"
+                    class="relative z-10 w-full h-full object-contain object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                  />
+                  <span class="absolute top-2 left-2 sm:top-3.5 sm:left-3.5 z-20 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-mint-soft text-ink font-mono text-[8px] sm:text-[10px] font-semibold uppercase tracking-[0.1em] shadow-sm">
+                    Deal #1
+                  </span>
+                </button>
+
+                <div class="px-2 pt-3 pb-2 sm:px-4 sm:pt-6 sm:pb-4">
+                  <div class="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5 mb-1.5 sm:mb-2">
+                    <h3 class="text-sm sm:text-xl lg:text-2xl font-semibold tracking-[-0.02em] text-ink leading-snug">
+                      Media Belajar Anak
+                    </h3>
+                    <span class="font-mono text-[9px] sm:text-[11px] uppercase tracking-[0.1em] text-ash shrink-0">
+                      Siap Cetak
+                    </span>
+                  </div>
+
+                  <p class="text-[11px] sm:text-sm font-normal leading-relaxed text-ink-soft mb-3 sm:mb-6">
+                    Media edukasi interaktif dan aktivitas siap cetak untuk belajar sambil bermain.
+                  </p>
+
+                  <dl class="hidden sm:grid grid-cols-3 gap-3 py-4 border-t border-b border-line text-xs mb-5">
+                    <div>
+                      <dt class="text-ash mb-1">Format</dt>
+                      <dd class="font-semibold text-moss">Siap Cetak</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Materi</dt>
+                      <dd class="font-semibold text-ink">Interaktif</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Status</dt>
+                      <dd class="font-semibold text-ink">Siap Pakai</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <div class="px-2 pb-2 sm:px-4 sm:pb-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2 sm:gap-3">
+                <button
+                  type="button"
+                  data-project-id="prod-deal-2"
+                  data-cursor-label="Detail"
+                  class="project-modal-trigger inline-flex items-center justify-center gap-1.5 px-3 py-2 sm:px-4 sm:py-2.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink text-[11px] sm:text-xs font-semibold transition-colors"
+                >
+                  <span>Ringkasan</span>
+                </button>
+
+                <button
+                  type="button"
+                  data-checkout-product="prod-deal-2"
+                  data-cursor-label="Ambil"
+                  class="checkout-trigger group inline-flex items-center justify-center sm:justify-end gap-2 px-3 py-2 sm:p-0 rounded-full sm:rounded-none bg-ink sm:bg-transparent text-sage sm:text-ink text-[11px] sm:text-xs font-semibold"
+                >
+                  <span class="sm:editorial-link">Ambil</span>
+                  <span class="hidden sm:flex arrow-circle size-10 lg:size-11 rounded-full bg-ink text-sage items-center justify-center group-hover:bg-sage group-hover:text-ink border border-ink shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                    </svg>
+                  </span>
+                  <span class="sm:hidden" aria-hidden="true">&nearr;</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- PRODUCT 04: Eduverse — Petualangan Genius -->
+            <article class="blur-reveal rounded-[1.25rem] sm:rounded-[1.75rem] bg-white p-1.5 sm:p-2.5 shadow-[0_24px_60px_-28px_rgba(7,29,32,0.2)] border border-line/70 flex flex-col justify-between" style="transition-delay: 160ms;">
+              <div>
+                <button
+                  type="button"
+                  data-checkout-product="prod-deal-1"
+                  data-cursor-label="Detail"
+                  aria-label="Lihat Eduverse — Petualangan Genius"
+                  class="checkout-trigger group flex items-center justify-center aspect-square w-full bg-white border border-line/70 text-ink rounded-[1rem] sm:rounded-[1.375rem] p-4 sm:p-7 relative overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+                >
+                  <img
+                    src="./assets/prod_eduverse.webp"
+                    alt="Eduverse — Petualangan Genius"
+                    loading="eager"
+                    decoding="async"
+                    class="relative z-10 w-full h-full object-contain object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                  />
+                  <span class="absolute top-2 left-2 sm:top-3.5 sm:left-3.5 z-20 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-mint-soft text-ink font-mono text-[8px] sm:text-[10px] font-semibold uppercase tracking-[0.1em] shadow-sm">
+                    Deal #2
+                  </span>
+                </button>
+
+                <div class="px-2 pt-3 pb-2 sm:px-4 sm:pt-6 sm:pb-4">
+                  <div class="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5 mb-1.5 sm:mb-2">
+                    <h3 class="text-sm sm:text-xl lg:text-2xl font-semibold tracking-[-0.02em] text-ink leading-snug">
+                      Eduverse Genius
+                    </h3>
+                    <span class="font-mono text-[9px] sm:text-[11px] uppercase tracking-[0.1em] text-ash shrink-0">
+                      PAUD – SD
+                    </span>
+                  </div>
+
+                  <p class="text-[11px] sm:text-sm font-normal leading-relaxed text-ink-soft mb-3 sm:mb-6">
+                    Platform belajar interaktif yang seru dan edukatif untuk anak usia dini sampai SD.
+                  </p>
+
+                  <dl class="hidden sm:grid grid-cols-3 gap-3 py-4 border-t border-b border-line text-xs mb-5">
+                    <div>
+                      <dt class="text-ash mb-1">Target</dt>
+                      <dd class="font-semibold text-moss">PAUD – SD</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Gaya</dt>
+                      <dd class="font-semibold text-ink">Interaktif</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Status</dt>
+                      <dd class="font-semibold text-ink">Siap Pakai</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <div class="px-2 pb-2 sm:px-4 sm:pb-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2 sm:gap-3">
+                <button
+                  type="button"
+                  data-project-id="prod-deal-1"
+                  data-cursor-label="Detail"
+                  class="project-modal-trigger inline-flex items-center justify-center gap-1.5 px-3 py-2 sm:px-4 sm:py-2.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink text-[11px] sm:text-xs font-semibold transition-colors"
+                >
+                  <span>Ringkasan</span>
+                </button>
+
+                <button
+                  type="button"
+                  data-checkout-product="prod-deal-1"
+                  data-cursor-label="Ambil"
+                  class="checkout-trigger group inline-flex items-center justify-center sm:justify-end gap-2 px-3 py-2 sm:p-0 rounded-full sm:rounded-none bg-ink sm:bg-transparent text-sage sm:text-ink text-[11px] sm:text-xs font-semibold"
+                >
+                  <span class="sm:editorial-link">Ambil</span>
+                  <span class="hidden sm:flex arrow-circle size-10 lg:size-11 rounded-full bg-ink text-sage items-center justify-center group-hover:bg-sage group-hover:text-ink border border-ink shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                    </svg>
+                  </span>
+                  <span class="sm:hidden" aria-hidden="true">&nearr;</span>
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- PRODUCT 05: Satset Motion (3:2 Frame with 3 Playable Video Variants) -->
+          <div class="flex justify-center">
+            <article class="blur-reveal w-full max-w-[760px] rounded-[1.5rem] sm:rounded-[1.75rem] bg-white p-2 sm:p-3 shadow-[0_24px_60px_-28px_rgba(7,29,32,0.2)] border border-line/70 flex flex-col justify-between" style="transition-delay: 200ms;">
+              <div>
+                <!-- Precision 3:2 Frame Holding 3 Video Variants Side-by-Side -->
+                <div class="relative w-full aspect-[3/2] bg-ink text-paper rounded-[1.15rem] sm:rounded-[1.375rem] overflow-hidden p-2 sm:p-3.5 flex flex-col">
+                  <!-- Top Header Bar Inside 3:2 Frame -->
+                  <div class="flex items-center justify-between gap-2 pb-1.5 sm:pb-2.5 shrink-0">
+                    <span class="px-2.5 py-0.5 sm:py-1 rounded-full bg-sage text-ink font-mono text-[9px] sm:text-[10px] font-semibold uppercase tracking-[0.12em]">
+                      Tools AI Video &middot; 3 Varian
+                    </span>
+                    <span class="font-mono text-[9px] sm:text-[10px] text-paper/65 hidden sm:inline">
+                      Klik video untuk memutar pratinjau
+                    </span>
+                  </div>
+
+                  <!-- 3-Column Video Variants Grid -->
+                  <div class="flex-1 min-h-0 grid grid-cols-3 gap-1.5 sm:gap-3">
+                    <!-- Varian 1 -->
+                    <div class="relative h-full w-full rounded-lg sm:rounded-xl overflow-hidden bg-black border border-sage/25 group">
+                      <video
+                        id="satset-video-1"
+                        data-satset-variant="1"
+                        controls
+                        playsinline
+                        loop
+                        preload="metadata"
+                        poster="./assets/satset_poster_1.jpg"
+                        class="satset-variant-video w-full h-full object-cover bg-black"
+                      >
+                        <source src="./assets/satset_video_1.mp4" type="video/mp4" />
+                      </video>
+                      <span class="pointer-events-none absolute top-1.5 left-1.5 sm:top-2 sm:left-2 z-10 px-1.5 py-0.5 sm:px-2 rounded-full bg-ink/85 border border-sage/40 text-sage font-mono text-[8px] sm:text-[9px] font-semibold uppercase tracking-[0.08em] backdrop-blur-sm">
+                        Varian 1
+                      </span>
+                    </div>
+
+                    <!-- Varian 2 -->
+                    <div class="relative h-full w-full rounded-lg sm:rounded-xl overflow-hidden bg-black border border-sage/25 group">
+                      <video
+                        id="satset-video-2"
+                        data-satset-variant="2"
+                        controls
+                        playsinline
+                        loop
+                        preload="metadata"
+                        poster="./assets/satset_poster_2.jpg"
+                        class="satset-variant-video w-full h-full object-cover bg-black"
+                      >
+                        <source src="./assets/satset_video_2.mp4" type="video/mp4" />
+                      </video>
+                      <span class="pointer-events-none absolute top-1.5 left-1.5 sm:top-2 sm:left-2 z-10 px-1.5 py-0.5 sm:px-2 rounded-full bg-ink/85 border border-sage/40 text-sage font-mono text-[8px] sm:text-[9px] font-semibold uppercase tracking-[0.08em] backdrop-blur-sm">
+                        Varian 2
+                      </span>
+                    </div>
+
+                    <!-- Varian 3 -->
+                    <div class="relative h-full w-full rounded-lg sm:rounded-xl overflow-hidden bg-black border border-sage/25 group">
+                      <video
+                        id="satset-video-3"
+                        data-satset-variant="3"
+                        controls
+                        playsinline
+                        loop
+                        preload="metadata"
+                        poster="./assets/satset_poster_3.jpg"
+                        class="satset-variant-video w-full h-full object-cover bg-black"
+                      >
+                        <source src="./assets/satset_video_3.mp4" type="video/mp4" />
+                      </video>
+                      <span class="pointer-events-none absolute top-1.5 left-1.5 sm:top-2 sm:left-2 z-10 px-1.5 py-0.5 sm:px-2 rounded-full bg-ink/85 border border-sage/40 text-sage font-mono text-[8px] sm:text-[9px] font-semibold uppercase tracking-[0.08em] backdrop-blur-sm">
+                        Varian 3
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Quick Variant Play Controls -->
+                <div class="px-3 pt-3.5 sm:px-4 sm:pt-4 flex flex-wrap items-center justify-center gap-2">
+                  <button
+                    type="button"
+                    data-play-variant="satset-video-1"
+                    class="satset-variant-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink font-mono text-[10px] sm:text-[11px] font-semibold transition-colors"
+                  >
+                    <span>&#9654; Varian 1</span>
+                  </button>
+                  <button
+                    type="button"
+                    data-play-variant="satset-video-2"
+                    class="satset-variant-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink font-mono text-[10px] sm:text-[11px] font-semibold transition-colors"
+                  >
+                    <span>&#9654; Varian 2</span>
+                  </button>
+                  <button
+                    type="button"
+                    data-play-variant="satset-video-3"
+                    class="satset-variant-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink font-mono text-[10px] sm:text-[11px] font-semibold transition-colors"
+                  >
+                    <span>&#9654; Varian 3</span>
+                  </button>
+                </div>
+
+                <div class="px-3 pt-4 pb-3 sm:px-4 sm:pt-5 sm:pb-4">
+                  <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 mb-2">
+                    <h3 class="text-lg sm:text-2xl font-semibold tracking-[-0.02em] text-ink">
+                      Satset Motion
+                    </h3>
+                    <span class="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.12em] text-ash shrink-0">
+                      AI Video
+                    </span>
+                  </div>
+
+                  <p class="text-xs sm:text-sm font-normal leading-relaxed text-ink-soft mb-5 sm:mb-6">
+                    Buat video animasi vertikal siap upload tanpa skill edit &amp; tanpa atur timeline. Tersedia berbagai gaya animasi &mdash; cukup tulis topik, AI siapkan ide, naskah, suara narator, animasi, musik &amp; subtitle, lalu export MP4.
+                  </p>
+
+                  <dl class="grid grid-cols-3 gap-2 sm:gap-3 py-3.5 sm:py-4 border-t border-b border-line text-[11px] sm:text-xs mb-4 sm:mb-5">
+                    <div>
+                      <dt class="text-ash mb-1">Preview</dt>
+                      <dd class="font-semibold text-moss">3 Varian Gaya</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Output</dt>
+                      <dd class="font-semibold text-ink">Export MP4</dd>
+                    </div>
+                    <div>
+                      <dt class="text-ash mb-1">Alur</dt>
+                      <dd class="font-semibold text-ink">Otomatis AI</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+
+              <div class="px-3 pb-3 sm:px-4 sm:pb-4 flex items-center justify-between gap-3">
+                <button
+                  type="button"
+                  data-project-id="prod-satset-motion"
+                  data-cursor-label="Detail"
+                  class="project-modal-trigger inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-line bg-paper hover:bg-paper-2 text-ink text-xs font-semibold transition-colors"
+                >
+                  <span>Ringkasan</span>
+                </button>
+
+                <button
+                  type="button"
+                  data-checkout-product="prod-satset-motion"
+                  data-cursor-label="Ambil"
+                  class="checkout-trigger group inline-flex items-center gap-2.5 text-xs font-semibold text-ink"
+                >
+                  <span class="editorial-link">Ambil Kesempatan</span>
+                  <span class="arrow-circle size-10 sm:size-11 rounded-full bg-ink text-sage flex items-center justify-center group-hover:bg-sage group-hover:text-ink border border-ink shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION F — KONTAK & KOLABORASI (DATA PRIBADI FILE 2)
+         ======================================================= -->
+    <section id="collaborate" class="perf-section py-12 sm:py-16 bg-paper paper-grid-bg text-ink border-t border-line">
+      <div class="max-w-7xl mx-auto px-5 sm:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <!-- Left: Editorial Callout -->
+          <div class="lg:col-span-7 reveal">
+            <p class="eyebrow mb-4">04 &mdash; Mari Terhubung &amp; Kolaborasi</p>
+            <h2
+              class="word-reveal display-tight text-[clamp(2.5rem,6vw,4.5rem)] font-semibold text-ink mb-6"
+              data-word-reveal
+            >
+              Mulai Diskusi &amp; Langkah Pertama.
+            </h2>
+            <p class="text-base sm:text-lg font-normal leading-relaxed text-ink-soft max-w-xl mb-9">
+              Mau tanya soal produk digital di atas, diskusi kolaborasi, atau bahas workflow AI buat kebutuhan kamu? Langsung hubungi gua lewat WhatsApp atau sosial media di samping.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+              <button
+                id="copy-collab-template-btn"
+                type="button"
+                data-cursor-label="Salin"
+                class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full bg-ink text-sage font-semibold text-sm hover:bg-sage hover:text-ink border border-ink transition-colors"
+              >
+                <span>Salin Format Pesan WhatsApp</span>
+              </button>
+              <button
+                id="open-drawer-from-collab"
+                type="button"
+                class="group inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-full border border-line bg-paper-2/60 text-ink font-medium text-sm hover:border-ink hover:bg-white transition-colors"
+              >
+                <span>Semua Link &amp; Produk</span>
+                <span aria-hidden="true" class="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">&nearr;</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Crisp Recessed Contact Directory (File 2 Personal Contacts) -->
+          <div class="lg:col-span-5 reveal">
+            <p class="eyebrow mb-3">
+              Kontak pribadi &amp; sosial media
+            </p>
+            <ul id="contact-channels-list" class="rounded-2xl border border-line bg-white divide-y divide-line overflow-hidden shadow-[0_18px_45px_-28px_rgba(7,29,32,0.16)]">
+              <!-- Populated dynamically from SITE_CONFIG.contacts -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION G — ROUNDED DARK FOREST FOOTER + MARQUEE + SOFT GLOW
+       ========================================================= -->
+  <footer
+    id="site-footer"
+    class="relative rounded-t-[2rem] sm:rounded-t-[3rem] bg-ink text-paper pt-10 sm:pt-14 pb-24 sm:pb-26 overflow-hidden"
+  >
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 relative z-10">
+      <!-- Top Statement + Oversized Back-to-Top Circle Button -->
+      <div class="flex items-center justify-between gap-6 pb-8 sm:pb-12 border-b border-paper/15">
+        <div>
+          <p class="eyebrow text-paper/45 mb-2">Zulnan Fahrizan &middot; BUKAN BOT.</p>
+          <p class="text-xl sm:text-3xl font-medium tracking-[-0.02em] text-paper">
+            Eksperimen. Bangun. <span class="text-sage">Buktikan.</span>
+          </p>
+        </div>
+
+        <a
+          href="#top"
+          aria-label="Kembali ke atas"
+          data-cursor-label="Atas"
+          class="group size-16 sm:size-24 rounded-full border border-paper/25 flex items-center justify-center text-paper hover:bg-sage hover:text-ink hover:border-sage transition-colors shrink-0"
+        >
+          <svg class="w-6 h-6 sm:w-8 sm:h-8 -rotate-45 transition-transform duration-300 group-hover:rotate-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
+      </div>
+
+      <!-- 12-Col Directory Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 py-8 sm:py-12">
+        <div class="lg:col-span-4 space-y-4">
+          <p class="font-display font-bold text-xl tracking-[-0.02em] text-paper">
+            BUKAN BOT<span class="text-sage">.</span>
+          </p>
+          <p class="text-sm sm:text-base text-paper/60 leading-relaxed max-w-sm">
+            Portofolio pribadi Zulnan Fahrizan &mdash; dokumentasi eksperimen nyata, workflow AI praktis, dan produk digital siap pakai lintas perangkat.
+          </p>
+        </div>
+
+        <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-x-6 gap-y-10">
+          <!-- Col 1: Navigasi -->
+          <div>
+            <p class="eyebrow text-paper/45 mb-4">Navigasi</p>
+            <ul class="space-y-2.5 text-sm text-paper/80">
+              <li><a href="#top" class="editorial-link hover:text-sage">Beranda</a></li>
+              <li><a href="#about" class="editorial-link hover:text-sage">Tentang</a></li>
+              <li><a href="#what-i-build" class="editorial-link hover:text-sage">Fokus</a></li>
+              <li><a href="#projects" class="editorial-link hover:text-sage">Karya &amp; Produk</a></li>
+              <li><a href="#collaborate" class="editorial-link hover:text-sage">Kontak</a></li>
+            </ul>
+          </div>
+
+          <!-- Col 2: Sosial Media (File 2 Personal Socials) -->
+          <div>
+            <p class="eyebrow text-paper/45 mb-4">Sosial Media</p>
+            <ul class="space-y-2.5 text-sm text-paper/80">
+              <li>
+                <a href="https://www.instagram.com/zulnanf.id" target="_blank" rel="noopener noreferrer" class="editorial-link hover:text-sage">
+                  <span>Instagram</span>
+                  <span aria-hidden="true" class="text-xs opacity-60">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.tiktok.com/@zulnanf.id" target="_blank" rel="noopener noreferrer" class="editorial-link hover:text-sage">
+                  <span>TikTok</span>
+                  <span aria-hidden="true" class="text-xs opacity-60">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://lynk.id/zulnandigipreneur" target="_blank" rel="noopener noreferrer" class="editorial-link hover:text-sage">
+                  <span>Lynk.id</span>
+                  <span aria-hidden="true" class="text-xs opacity-60">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/zulnanf-glitch" target="_blank" rel="noopener noreferrer" class="editorial-link hover:text-sage">
+                  <span>GitHub</span>
+                  <span aria-hidden="true" class="text-xs opacity-60">&nearr;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Col 3: Kontak Langsung -->
+          <div>
+            <p class="eyebrow text-paper/45 mb-4">Kontak</p>
+            <ul id="footer-socials-list" class="space-y-2.5 text-sm text-paper/80">
+              <!-- Populated dynamically from SITE_CONFIG.socials -->
+            </ul>
+          </div>
+
+          <!-- Col 4: Kebijakan -->
+          <div>
+            <p class="eyebrow text-paper/45 mb-4">Kebijakan</p>
+            <ul class="space-y-2.5 text-sm text-paper/80">
+              <li><button type="button" data-policy="layanan" class="policy-btn editorial-link hover:text-sage text-left">Ketentuan Layanan</button></li>
+              <li><button type="button" data-policy="privasi" class="policy-btn editorial-link hover:text-sage text-left">Kebijakan Privasi</button></li>
+              <li><button type="button" data-policy="pengiriman" class="policy-btn editorial-link hover:text-sage text-left">Kebijakan Pengiriman</button></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll-Linked Continuous Marquee Wordmark -->
+    <div class="relative z-10 py-4 sm:py-6 border-t border-b border-paper/12 select-none overflow-hidden" aria-hidden="true">
+      <div id="footer-marquee-track" class="flex items-center whitespace-nowrap will-change-transform">
+        <span class="display-tight font-semibold text-[clamp(4rem,15vw,13.5rem)] text-paper pr-10">
+          BUKAN BOT.
+        </span>
+        <span class="display-tight font-semibold text-[clamp(4rem,15vw,13.5rem)] text-paper/25 pr-10">
+          Zulnan Fahrizan
+        </span>
+        <span class="display-tight font-semibold text-[clamp(4rem,15vw,13.5rem)] text-sage pr-10">
+          BUKAN BOT.
+        </span>
+        <span class="display-tight font-semibold text-[clamp(4rem,15vw,13.5rem)] text-paper/25 pr-10">
+          Produk Digital
+        </span>
+      </div>
+    </div>
+
+    <!-- Copyright Bar -->
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 relative z-10">
+      <p class="eyebrow text-paper/45">&copy; <span id="current-year">2026</span> BUKAN BOT. &mdash; ZULNAN FAHRIZAN.</p>
+    </div>
+
+    <!-- Scroll-Linked Stepped Pyramid Glow (Exact File 1 Botanical Spectrum) -->
+    <div
+      id="footer-glow"
+      aria-hidden="true"
+      class="footer-glow-wrap absolute inset-x-0 bottom-0 h-[130px] sm:h-[170px] z-0 grid grid-cols-9 items-end opacity-80 blur-2xl sm:blur-3xl"
+      style="transform: scaleY(0.18);"
+    >
+      <div class="h-[34%] bg-gradient-to-t from-[#103538] via-[#6BB5A8]/55 to-transparent"></div>
+      <div class="h-[52%] bg-gradient-to-t from-[#195354] via-[#7CC5B6]/65 to-transparent"></div>
+      <div class="h-[72%] bg-gradient-to-t from-[#195354] via-[#6BB5A8]/75 to-[#D0ECE6]/40"></div>
+      <div class="h-[88%] bg-gradient-to-t from-[#154A4F] via-[#7CC5B6]/85 to-[#D0ECE6]/55"></div>
+      <div class="h-full bg-gradient-to-t from-[#195354] via-[#7CC5B6] to-[#D0ECE6]/70"></div>
+      <div class="h-[88%] bg-gradient-to-t from-[#154A4F] via-[#7CC5B6]/85 to-[#D0ECE6]/55"></div>
+      <div class="h-[72%] bg-gradient-to-t from-[#195354] via-[#6BB5A8]/75 to-[#D0ECE6]/40"></div>
+      <div class="h-[52%] bg-gradient-to-t from-[#195354] via-[#7CC5B6]/65 to-transparent"></div>
+      <div class="h-[34%] bg-gradient-to-t from-[#103538] via-[#6BB5A8]/55 to-transparent"></div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PRODUCT & POLICY DETAIL MODAL
+       ========================================================= -->
+  <div
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-project-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-ink/80 backdrop-blur-sm"
+  >
+    <div class="w-full max-w-xl rounded-[1.5rem] bg-paper text-ink border border-line p-6 sm:p-9 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 pb-5 border-b border-line">
+        <div>
+          <p id="modal-project-category" class="eyebrow text-moss mb-1.5">
+            Category
+          </p>
+          <h3 id="modal-project-title" class="text-2xl sm:text-3xl font-semibold tracking-[-0.025em] text-ink">
+            Product Title
+          </h3>
+        </div>
+        <button
+          id="close-project-modal"
+          type="button"
+          aria-label="Tutup detail"
+          class="w-10 h-10 rounded-full border border-line flex items-center justify-center text-ink hover:bg-ink hover:text-sage hover:border-ink transition-colors"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="py-6 space-y-5">
+        <p id="modal-project-desc" class="text-sm sm:text-base font-normal leading-relaxed text-ink-soft"></p>
+        <ul id="modal-project-highlights" class="border-t border-line divide-y divide-line text-sm"></ul>
+      </div>
+
+      <div class="pt-5 border-t border-line flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
+        <span id="modal-project-status" class="font-mono text-xs uppercase tracking-[0.12em] text-ash">
+          Status
+        </span>
+        <div id="modal-project-action"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       HERO PORTRAIT PREVIEW LIGHTBOX MODAL
+       ========================================================= -->
+  <div
+    id="portrait-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Pratinjau foto profil Zulnan Fahrizan"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-8 bg-ink/90 backdrop-blur-md"
+  >
+    <div class="relative max-w-md w-full rounded-[1.75rem] bg-ink border border-sage/30 p-3 shadow-2xl">
+      <button
+        id="close-portrait-modal"
+        type="button"
+        aria-label="Tutup pratinjau foto"
+        class="absolute top-5 right-5 z-10 w-10 h-10 rounded-full bg-ink/85 border border-paper/25 flex items-center justify-center text-paper hover:bg-sage hover:text-ink hover:border-sage transition-colors"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <img
+        src="./assets/hero_zulnan.jpg"
+        alt="Zulnan Fahrizan — BUKAN BOT."
+        class="w-full h-auto max-h-[75vh] object-contain rounded-[1.25rem]"
+      />
+      <div class="px-2 pt-3 pb-1 flex items-center justify-between text-xs font-mono text-paper/75">
+        <span>Zulnan Fahrizan</span>
+        <span class="text-sage">BUKAN BOT.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST MESSAGE BOX (NO alert() USED)
+       ========================================================= -->
+  <div
+    id="toast-box"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-20 sm:bottom-8 right-5 z-50 max-w-xs px-4 py-3 rounded-xl bg-ink text-paper border border-sage/70 text-xs font-medium shadow-2xl opacity-0 pointer-events-none translate-y-2 transition-all duration-300"
+  >
+    <span id="toast-message"></span>
+  </div>
+
+  <!-- =========================================================
+       CONFIGURATION, MOTION & INTERACTION LOGIC
+       ========================================================= -->
+  <script src="./js/main.js"></script>
+</body>
+</html>
