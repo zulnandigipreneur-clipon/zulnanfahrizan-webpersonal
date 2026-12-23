@@ -1064,9 +1064,9 @@
       const INSIGHTS = {
         all: {
           tag: 'Keunggulan Ganda clipON',
-          meta: 'Jalur 01 + Jalur 03 dalam satu ekosistem',
+          meta: 'Jalur 01 + Jalur 03 + Custom Website Sendiri',
           title: 'Di clipON, kamu tidak perlu pilih salah satu.',
-          desc: 'Sekali mulai, pemula langsung dapat dua jalur sekaligus: <strong class="font-semibold text-ink">langsung jualan produk siap pakai (Reseller)</strong> dan <strong class="font-semibold text-ink">belajar bikin produk digital sendiri dengan 39+ AI Tools Engine (Creator)</strong>.',
+          desc: 'Sekali mulai, kamu langsung dapat <strong class="font-semibold text-ink">produk siap jual (Reseller)</strong>, <strong class="font-semibold text-ink">39+ AI Tools (Creator)</strong>, sekaligus <strong class="font-semibold text-ink">website fleksibel yang bisa di-custom</strong> untuk membesarkan brand sendiri.',
           ctaText: 'Lihat Paket Sesuai Kebutuhan',
           ctaHref: '#projects',
         },
