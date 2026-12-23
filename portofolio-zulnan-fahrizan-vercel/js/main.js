@@ -1045,6 +1045,126 @@
     }
 
     // =========================================================
+    // INTERACTIVE 3 JALUR MATRIX (TAB + COLUMN SYNC)
+    // =========================================================
+    function initJalurInteractive() {
+      const matrix = document.getElementById('jalur-matrix');
+      if (!matrix) return;
+
+      const tabs = Array.from(document.querySelectorAll('[data-jalur-select]'));
+      const cols = Array.from(document.querySelectorAll('[data-jalur-col]'));
+      const insight = document.getElementById('jalur-insight');
+      const tagEl = document.getElementById('jalur-insight-tag');
+      const metaEl = document.getElementById('jalur-insight-meta');
+      const titleEl = document.getElementById('jalur-insight-title');
+      const descEl = document.getElementById('jalur-insight-desc');
+      const ctaEl = document.getElementById('jalur-insight-cta');
+      const ctaTextEl = document.getElementById('jalur-insight-cta-text');
+
+      const INSIGHTS = {
+        all: {
+          tag: 'Keunggulan Ganda clipON',
+          meta: 'Jalur 01 + Jalur 03 dalam satu ekosistem',
+          title: 'Di clipON, kamu tidak perlu pilih salah satu.',
+          desc: 'Sekali mulai, pemula langsung dapat dua jalur sekaligus: <strong class="font-semibold text-ink">langsung jualan produk siap pakai (Reseller)</strong> dan <strong class="font-semibold text-ink">belajar bikin produk digital sendiri dengan 39+ AI Tools Engine (Creator)</strong>.',
+          ctaText: 'Lihat Paket Sesuai Kebutuhan',
+          ctaHref: '#projects',
+        },
+        '1': {
+          tag: 'Jalur 01 · Buat Sendiri',
+          meta: 'Bebas bikin produk dengan brand milikmu',
+          title: 'Bikin sendiri tidak harus lama kalau pakai 39+ AI Tools.',
+          desc: 'Biasanya jalur creator butuh waktu lama untuk riset dan merakit produk dari nol. Dengan <strong class="font-semibold text-ink">39 Tools Engine Generator</strong>, kamu bisa memangkas proses belajar dan langsung menciptakan tools, game, hingga buku digital sendiri.',
+          ctaText: 'Lihat 39 Tools Engine',
+          ctaHref: 'https://lynk.id/zulnandigipreneur/o7x230wz1zow',
+        },
+        '2': {
+          tag: 'Jalur 02 · Jadi Affiliate',
+          meta: 'Fokus promosi tanpa pegang produk',
+          title: 'Cepat mulai, tapi kamu hanya terima komisi.',
+          desc: 'Affiliate cocok kalau kamu hanya ingin menjual produk orang lain. Kalau ingin <strong class="font-semibold text-ink">keuntungan 100% dan bebas atur harga sendiri</strong>, gabungan Jalur Reseller + Creator di clipON jauh lebih menguntungkan untuk jangka panjang.',
+          ctaText: 'Bandingkan dengan clipON',
+          ctaHref: '#projects',
+        },
+        '3': {
+          tag: 'Jalur 03 · Jadi Reseller',
+          meta: 'Paling praktis untuk pemula',
+          title: 'Langsung jualan tanpa capek bikin produk dari nol.',
+          desc: 'Semua produk di <strong class="font-semibold text-ink">WEB APP by clipON</strong> sudah disiapkan dengan tampilan profesional. Kamu bisa langsung fokus promosi, tentukan harga sendiri, dan nikmati potensi keuntungan 100%.',
+          ctaText: 'Mulai dari WEB APP by clipON',
+          ctaHref: 'https://lynk.id/zulnandigipreneur/r9kn0z0p5201',
+        },
+        combo: {
+          tag: 'Kombinasi Terbaik · 1 + 3',
+          meta: 'Dua jalur aktif sekaligus di clipON',
+          title: 'Jualan hari ini, bangun produk sendiri sambil jalan.',
+          desc: 'Di <strong class="font-semibold text-ink">clipON</strong>, Jalur 03 (Reseller) membuatmu bisa langsung menghasilkan tanpa menunggu ahli, sementara Jalur 01 (Creator + 39 Tools) membekalimu skill menciptakan aset digital milikmu sendiri.',
+          ctaText: 'Pilih Paket Sekarang',
+          ctaHref: '#projects',
+        },
+      };
+
+      function applyState(key) {
+        const data = INSIGHTS[key] || INSIGHTS.all;
+        matrix.setAttribute('data-selected', key);
+
+        tabs.forEach((tab) => {
+          const active = tab.getAttribute('data-jalur-select') === key;
+          tab.classList.toggle('is-active', active);
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+
+        cols.forEach((col) => {
+          const colKey = col.getAttribute('data-jalur-col');
+          const highlight =
+            key === colKey || (key === 'combo' && (colKey === '1' || colKey === '3'));
+          col.classList.toggle('is-highlighted', highlight);
+        });
+
+        if (insight && tagEl && metaEl && titleEl && descEl && ctaEl && ctaTextEl) {
+          insight.style.opacity = '0.45';
+          setTimeout(() => {
+            tagEl.textContent = data.tag;
+            metaEl.textContent = data.meta;
+            titleEl.textContent = data.title;
+            descEl.innerHTML = data.desc;
+            ctaTextEl.textContent = data.ctaText;
+            ctaEl.setAttribute('href', data.ctaHref);
+            if (data.ctaHref.startsWith('http')) {
+              ctaEl.setAttribute('target', '_blank');
+              ctaEl.setAttribute('rel', 'noopener noreferrer');
+            } else {
+              ctaEl.removeAttribute('target');
+              ctaEl.removeAttribute('rel');
+            }
+            insight.style.opacity = '1';
+          }, 120);
+        }
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          applyState(tab.getAttribute('data-jalur-select') || 'all');
+        });
+      });
+
+      cols.forEach((col) => {
+        const activate = () => {
+          const key = col.getAttribute('data-jalur-col');
+          const current = matrix.getAttribute('data-selected');
+          applyState(current === key ? 'all' : key);
+        };
+        col.addEventListener('click', activate);
+        col.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            activate();
+          }
+        });
+      });
+    }
+
+    // =========================================================
     // BOOTSTRAP ON DOM READY
     // =========================================================
     document.addEventListener('DOMContentLoaded', () => {
@@ -1064,6 +1184,7 @@
         initCustomCursor();
         initCollabTemplate();
         initSatsetVideoPlayer();
+        initJalurInteractive();
       } catch (err) {
         console.error('Initialization error:', err);
       }
